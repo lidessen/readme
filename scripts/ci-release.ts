@@ -100,7 +100,9 @@ export async function auditRelease(root: string): Promise<number> {
     .map((path) => path.split("/").at(-1)!.replace(/^_/, "").replace(/\.mdx?$/, ""));
   for (const path of assetFiles) {
     assertPublicAsset(path);
-    if (path.startsWith("posts/") && path.split("/").some((part) => drafts.includes(part))) {
+    const segments = path.split("/");
+    const postsIndex = segments.indexOf("posts");
+    if (postsIndex !== -1 && segments.slice(postsIndex + 1).some((part) => drafts.includes(part))) {
       throw new Error(`Draft was included in public output: ${path}`);
     }
     const contents = await readFile(join(assets, path));

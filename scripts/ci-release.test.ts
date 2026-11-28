@@ -49,6 +49,17 @@ test("release audit verifies actual files and fails closed on packaging changes"
       }
     }
     expect(await auditRelease(root)).toBe(5);
+    await writeFile(join(root, "blog/_draft.md"), "Draft");
+    for (const prefix of ["posts", "en/posts"]) {
+      for (const dir of [join(root, "dist"), join(worker, "assets")]) {
+        await mkdir(join(dir, prefix, "draft"), { recursive: true });
+        await writeFile(join(dir, prefix, "draft/index.html"), "Draft");
+      }
+      await expect(auditRelease(root)).rejects.toThrow(`Draft was included in public output: ${prefix}/draft/index.html`);
+      for (const dir of [join(root, "dist"), join(worker, "assets")]) {
+        await rm(join(dir, prefix), { recursive: true });
+      }
+    }
     await mkdir(join(root, ".cloudflare/output/v0/containers"));
     await expect(auditRelease(root)).rejects.toThrow("Additional build output resources");
     await rm(join(root, ".cloudflare/output/v0/containers"), { recursive: true });
