@@ -16,6 +16,7 @@
       "description": "设计架构与界面，改造开发环境，维护代码和依赖，验证行为并撰写项目文档；带目标推进开发、分治并行，只把少量自足决策点交给人类。",
       "skills": [
         "architecture",
+        "arch-cleanup",
         "assurance-review",
         "concept-naming",
         "defrag",
