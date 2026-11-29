@@ -7,6 +7,7 @@
 - 增量核对：`8670b1a` / 2026-11-25（draft-video 技能全文与候选探索条目；本次技能及索引改动除外，其他来源未重新核对）
 - 增量核对：`be52c00` / 2026-11-25（新增首页标题字体短文全文与 `notes/` 中文原文清单；其他来源未重新核对）
 - 增量核对：`627ea85` / 2026-11-25（Workcells 技能入口与 README 中的工具状态；其他来源未重新核对）
+- 增量核对：2026-11-29（新增 Harness 控制理论全文与索引条目；其他来源未重新核对）
 - 维护：[principles-index](skills/principles-index/SKILL.md)（收录标准、状态口径与刷新流程见该技能）
 
 这是本仓库哲学、方法论与原则的检索工具（finding aid）。每条 = 主题、鉴别性搜索关键词、来源位置
@@ -29,7 +30,7 @@
 | 当前技能 | 当前可用的 `skills/*/SKILL.md` 入口 | 当前维护的指导，可直接使用 |
 | 当前技能（参考） | 技能内被点名的方法 references | 按需加载的深化材料 |
 | 候选技能（工具暂停） | 依赖改造中、当前不可用工具的技能入口 | 可阅读方法，工具恢复并验证前暂不推荐安装或执行 |
-| 方法摘编 | `theory/` 两篇摘编 | 从形成资料整理，不是原始记录，不替代原文 |
+| 方法摘编 | `theory/` 方法摘编 | 整理工作性方法，不是历史原始记录 |
 | 演进想法 | `theory/thoughts/` 与相关短想法 | 方法形成中的材料，不是已验证结论 |
 | 历史原文 | 旧仓固定提交迁入的三份文件 | 保留原始字节与历史表述，按历史地位阅读 |
 | 项目材料归档 | `theory/archive/**` | 有保留价值的 Rossovia 项目材料，不是本仓库当前方法 |
@@ -71,6 +72,7 @@
 | 方法发展、八维评估与遗传演进 | development / quality-assessment / evolution | [skill-incubator development.md § 把核心选择发展为工作关系](skills/skill-incubator/references/development.md#把核心选择发展为工作关系)、[quality-assessment.md § 八维设计量表](skills/skill-incubator/references/quality-assessment.md#八维设计量表)、[evolution.md § 遗传什么](skills/skill-incubator/references/evolution.md#遗传什么表达什么) | 当前技能（参考） |
 | 技能怎样发展、效果怎样判断 | 验证分层、比较、结论强度 | [theory/skill-development.md § 写清当前能支持的结论](theory/skill-development.md#写清当前能支持的结论) | 方法摘编 |
 | 技能形成记录（doc-writing、质量评估、architecture、divide、defrag、steward、孵化实验） | Rossovia 形成记录 | [theory/archive/README.md § 技能形成记录](theory/archive/README.md#技能形成记录) | 项目材料归档 |
+| Harness 控制理论：闭环、分层与门禁 | Agent、Harness、terminal tool、软门禁、多出口 | [theory/harness-control-theory.md](theory/harness-control-theory.md) | 方法摘编 |
 | Agent 人格与差异化视角设计 | MBTI 维度、委派人格 | [skills/agent-personality/SKILL.md § 主流程](skills/agent-personality/SKILL.md#主流程) | 当前技能 |
 | AI 性格与 Agent 心理学的探索 | 矛盾人格、统一自我、输入形式、harness | [notes/2026-08-24-conflicting-thoughts-and-self.md](notes/2026-08-24-conflicting-thoughts-and-self.md)、[notes/2026-08-27-agent-psychology.md](notes/2026-08-27-agent-psychology.md)、[blog/_01-ai-personality.md](blog/_01-ai-personality.md) | 短想法、草稿 |
 

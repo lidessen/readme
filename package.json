@@ -6,6 +6,7 @@
   "scripts": {
     "build": "bun build.ts",
     "test": "bun test scripts",
+    "search": "bun run scripts/search-principles.ts",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "deploy": "bun run build:workers && bun run audit:workers && cf deploy --prebuilt --no-provision",
     "build:workers": "bun run build && cf build",
