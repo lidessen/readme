@@ -1,4 +1,5 @@
 import { expect, test } from "bun:test";
+import packageMetadata from "../package.json";
 import { assertProductionBuild, assertPublicAsset } from "./ci-release.ts";
 
 const sha = "8cfd5f485af4b39405ef2a3a9b40f2bb4f8ffd3e";
@@ -33,11 +34,17 @@ import { auditRelease } from "./ci-release.ts";
 
 test("release audit verifies actual files and fails closed on packaging changes", async () => {
   const root = await mkdtemp(join(tmpdir(), "readme-ci-audit-"));
-  const worker = join(root, ".cloudflare/output/v0/workers/default");
+  const output = join(root, ".cloudflare/output/v1");
+  const worker = join(output, "workers/default");
   try {
     await mkdir(join(root, "blog"), { recursive: true });
     await mkdir(worker, { recursive: true });
-    await writeFile(join(root, ".cloudflare/output/v0/config.json"), JSON.stringify({ buildContext: { isPreview: false } }));
+    const outputConfig = {
+      producer: { name: "wrangler", version: packageMetadata.devDependencies.wrangler },
+      buildContext: { isPreview: false },
+    };
+    const metadataPath = join(output, "config.json");
+    await writeFile(metadataPath, JSON.stringify(outputConfig));
     const config = { name: "lidessen-readme", compatibilityDate: "2026-11-07", assets: { notFoundHandling: "404-page" } };
     await writeFile(join(worker, "worker.config.json"), JSON.stringify(config));
     const paths = ["index.html", "404.html", "about/index.html", "thoughts/index.html", "skills/index.html"];
@@ -60,9 +67,12 @@ test("release audit verifies actual files and fails closed on packaging changes"
         await rm(join(dir, prefix), { recursive: true });
       }
     }
-    await mkdir(join(root, ".cloudflare/output/v0/containers"));
+    await writeFile(metadataPath, JSON.stringify({ ...outputConfig, producer: { name: "other", version: "1.0.0" } }));
+    await expect(auditRelease(root)).rejects.toThrow("Unexpected build output configuration");
+    await writeFile(metadataPath, JSON.stringify(outputConfig));
+    await mkdir(join(output, "containers"));
     await expect(auditRelease(root)).rejects.toThrow("Additional build output resources");
-    await rm(join(root, ".cloudflare/output/v0/containers"), { recursive: true });
+    await rm(join(output, "containers"), { recursive: true });
     await rename(join(worker, "assets"), join(worker, "assets-original"));
     await symlink(join(worker, "assets-original"), join(worker, "assets"));
     await expect(auditRelease(root)).rejects.toThrow("Symlink");

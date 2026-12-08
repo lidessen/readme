@@ -22,7 +22,7 @@
 | 通用技能库 | 跨项目复用的开发、架构、写作、测试与方法技能（当前暂排除未就绪的 `workcells-development-loop` 出推荐安装） | 不承载具体项目合同与私有路径 | [skills/](skills/)、[skills.sh.json](skills.sh.json) | 可用 |
 | 理论与归档 | 历史原文、方法摘编、当前想法与 Rossovia 材料归档 | 归档保留当时证据边界，不冒充当前方法 | [theory/README.md](theory/README.md) | 可用 |
 | 内容写作 | 中文源短想法、英文译文、文章草稿与配图 | 以 `_` 开头的草稿严禁进入公开构建输出 | `notes/`、`blog/` | 可用 |
-| 静态构建与发布 | Meowpress (`0.3.0-alpha.9`) + Cloudflare Workers Static Assets 审计与 dry-run 门禁 | 只发布 `dist/`；`build:ci`/`deploy:ci` 锁定 `bun@1.4.4` | [package.json](package.json)、[README.md](README.md#站点) | 可用 |
+| 静态构建与发布 | Meowpress (`0.3.0-alpha.14`) + Cloudflare Workers Static Assets 审计与 dry-run 门禁 | 只发布 `dist/`；`build:ci`/`deploy:ci` 锁定 `bun@1.4.4` | [package.json](package.json)、[README.md](README.md#站点) | 可用 |
 
 ## 3. 主要工作内容
 

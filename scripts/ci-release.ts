@@ -1,9 +1,11 @@
 import { createHash } from "node:crypto";
 import { lstat, readFile, readdir } from "node:fs/promises";
 import { extname, join } from "node:path";
+import { isDeepStrictEqual } from "node:util";
+import packageMetadata from "../package.json";
 
 const workerName = "lidessen-readme";
-const outputRoot = ".cloudflare/output/v0";
+const outputRoot = ".cloudflare/output/v1";
 const allowedExtensions = new Set([
   ".html", ".css", ".js", ".json", ".xml", ".txt", ".md", ".svg", ".png",
   ".jpg", ".jpeg", ".gif", ".webp", ".avif", ".ico", ".woff", ".woff2", ".ttf", ".otf",
@@ -71,7 +73,10 @@ export async function auditRelease(root: string): Promise<number> {
     throw new Error("Additional build output resources are not allowed.");
   }
   const outputConfig = JSON.parse(await readFile(join(output, "config.json"), "utf8"));
-  if (JSON.stringify(outputConfig) !== JSON.stringify({ buildContext: { isPreview: false } })) {
+  if (!isDeepStrictEqual(outputConfig, {
+    producer: { name: "wrangler", version: packageMetadata.devDependencies.wrangler },
+    buildContext: { isPreview: false },
+  })) {
     throw new Error("Unexpected build output configuration.");
   }
   const workers = await readdir(join(output, "workers"));
