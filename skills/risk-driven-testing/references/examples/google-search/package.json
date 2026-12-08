@@ -5,7 +5,7 @@
   "description": "Google search behavior projection with atomic actions and Playwright Test",
   "type": "module",
   "engines": {
-    "node": ">=24.0.0"
+    "node": ">=26.0.0"
   },
   "scripts": {
     "test": "playwright test",
@@ -16,7 +16,7 @@
     "playwright": "1.64.1"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
-    "typescript": "^5.6.0"
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
   }
 }

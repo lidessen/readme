@@ -35,7 +35,7 @@ google-search/                          项目根目录
 
 ## 运行
 
-需要 Node 24、npm 和本机 Chrome。依赖由 lockfile 固定，锁定包来自公开 npm registry，
+需要 Node 26 或更高版本、npm 和本机 Chrome。依赖由 lockfile 固定，锁定包来自公开 npm registry，
 并使用锁文件中的 integrity 校验。以下命令在本目录（示例项目根）执行：
 
 ```sh
