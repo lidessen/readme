@@ -1,6 +1,6 @@
 ---
 name: visual-language
-description: 从场景、任务与感知关系推导界面的视觉表达，决策配色、排版密度、形态、材质光影与状态表达，并在多风格对照、状态叠加和数据报表中验证取舍。用于产品界面、组件库、多主题系统、样式选型与 Agent 组装报表；全流程信息架构设计用 interface-design，已选定特定既有风格规范时直接遵循对应规范。
+description: 默认从场景、任务与感知关系推导通用的视觉表达，决策配色、排版密度、形态、材质光影与状态表达，并在多风格对照、状态叠加和数据报表中验证取舍。用于产品界面、组件库、多主题系统、样式选型与 Agent 组装报表；仅当用户明确点名 frosted-ui（含常见口语或误拼 forest）、白瓷、夜航、单层微雾面板等既有方言时，才按需加载对应方言规范，通用的“精致”“现代”“高级感”等泛化诉求不触发任何具体方言。全流程信息架构设计用 interface-design。
 metadata:
   short-description: 推导并验证界面的视觉语言
   lang: zh
@@ -26,7 +26,7 @@ metadata:
 
 以下每条都有推导依据、参考实例和失效条件；详细参数与反例见 [可迁移设计判断](references/design-judgments.md)。实例数值源于特定场景，不是普适常数。
 
-- **常态可见，且给交互反馈留余量。** 默认态足以区分信息与可操作入口，同时为 hover / active / selected / focus 留出感知差空间（例如 100% 桌面微光面中常态留约三成悬停边缘光影）。强光屏或纯触屏不能指望 hover 补发现性。
+- **常态可见，且给交互反馈留余量。** 默认态足以区分信息与可操作入口，同时为 hover / active / selected / focus 留出感知差空间（例如微光面方案为常态保留适度边缘光影余量，平面线框靠边线/填充阶梯留出余量）。强光屏或纯触屏不能指望 hover 补发现性。
 - **动作与持续状态分离。** 瞬时触发动作释放即复原，结果用短暂回执（如“已保存”+勾号，不改变宽度）；持续状态稳定占据线索且移开指针仍成立。禁用时移除暗示可操作的反馈，保留可读标签；忙碌锁宽并防重提。
 - **文字、图标、点击范围与间距。** 叙述用自然字距 UI 字体，比较/实时数字用 `tabular-nums`，需要逐字符辨认的技术标识可用等宽字体。图标和文字按视觉重量配对（参考 `14–16px` / `~1.5px` 线宽、随 `currentColor`、图文间距 `~6px`）。视觉尺寸与命中热区解耦（按平台和输入方式核对触控范围及相邻间距），分组间距明显大于组内间距。
 - **综合色与共同光源。** 看前景+底材+边线+光影叠加后的综合观感。先定正文、辅助信息与强调内容的对比顺序，再在真实底面上校色。降低底色透明度时避免连文字一起淡化。告警强度由误读代价决定，并保留文字或形状线索。若采用光影，统一受光方向，说明阴影是在提示接触、悬浮还是遮挡。
@@ -50,15 +50,28 @@ metadata:
 - 窗口环境变化影响可读性：看 [Microsoft Fluent Mica](https://learn.microsoft.com/en-us/windows/apps/design/style/mica) 的基底与纯色回退。
 - 多视图难共享节奏：看 [Linear 界面重设计](https://linear.app/now/how-we-redesigned-the-linear-ui) 怎样检验密度和层级。
 
+## 方言（按需加载）
+
+**默认是通用推导**。未明确点名方言时，按上述流程从场景与任务推导视觉表达；用户只说“精致”“现代”“高级感”“干净”等泛化词时，**绝不**自动启用任何方言。
+
+只有用户明确点名某个方言（含其变体名或常见口语/误拼）时，才按需加载对应方言目录。冲突优先级：**项目显式规范/既有令牌 > 点名的方言（仅覆写层 3）> 本技能通用默认**；任何方言不得破坏层 1（语义与行为）与层 2（感知关系）。
+
+| 方言 | 触发词（含容错） | 适用与不适用 | 入口 |
+| --- | --- | --- | --- |
+| `frosted-ui` | `frosted-ui`、`forest`（口语或误拼容错）、白瓷、夜航、单层微雾面板 | 高频常驻工具（App A）或阅读优先界面（Web B）；不适用于终端 TUI、营销着陆页或高对比实体卡片风格 | [frosted-ui 方言](references/dialects/frosted-ui/README.md) |
+
+方言的覆写槽位、优先级细则与新增下一种方言的步骤见 [方言架构与新增指南](references/dialects/README.md)。
+
 ## 按需加载参考
 
-- 推导逻辑、量化实例、失效边界、暗色分层与无阴影替代矩阵：[可迁移设计判断](references/design-judgments.md)
+- 推导逻辑、失效边界、暗色分层与无阴影替代矩阵：[可迁移设计判断](references/design-judgments.md)
 - 五维风格选择与联动依赖、微光面 / 平面线框 / 排印主导对同一组按钮与 Tabs 的对照、相邻三态防碰撞反例、Tabs vs 分段选择器辨析：[风格选择、多风格对照与控件辨析](references/styles-and-controls.md)
 - 空间与材质回退、成组状态试作、压力测试、数据报表组装、无专用 CSS 检验与换数据复验：[场景推演、数据报表与验证](references/scenarios-and-validation.md)
+- 按需加载的成套方言决策与新增指南：[方言架构](references/dialects/README.md)（当前内置 [frosted-ui](references/dialects/frosted-ui/README.md)）
 - 按主题快速检索：[原则索引](PRINCIPLES-INDEX.md)
 
 ## 交付要求与相邻边界
 
-交付应交代：**现场证据与约束 → 三层分离的决定（保留了什么语义/关系、选择了哪组表现手法）→ 依据与代价 → 何时失效/重选 → 已验证范围与未实测范围**。
+交付应交代：**现场证据与约束 → 三层分离的决定（保留了什么语义/关系、选择了哪组表现手法及是否启用某方言）→ 依据与代价 → 何时失效/重选 → 已验证范围与未实测范围**。
 
-本技能可脱离其他技能独立落地。需要梳理整页信息架构与任务流时，可按需配合 [interface-design](https://github.com/lidessen/readme/blob/main/skills/interface-design/SKILL.md)；若已明确选用单层微雾面板规范，可直接查阅 [frosted-ui](https://github.com/lidessen/readme/blob/main/skills/frosted-ui/SKILL.md)。
+本技能可脱离其他技能独立落地。需要梳理整页信息架构与任务流时，可按需配合 [interface-design](https://github.com/lidessen/readme/blob/main/skills/interface-design/SKILL.md)；仅在用户明确点名 `frosted-ui` / `forest` / 白瓷 / 夜航 / 单层微雾面板时，才按需加载 [frosted-ui 方言](references/dialects/frosted-ui/README.md)。

@@ -7,6 +7,8 @@
 | 三层严格分离 | 语义与行为、感知关系、表现手法、换皮 | [技能入口](SKILL.md#先分清三层不混为一谈) | 当前技能 |
 | 六条核心判断 | 常态余量、动作状态、排字、综合色、暗色分层、无阴影 | [技能入口](SKILL.md#六条核心判断可检验有边界) | 当前技能 |
 | 工作流与外部参考 | 单变量、加压、Apple、Mica、Linear | [工作流](SKILL.md#工作流从场景推导并收敛风格)、[外部参考](SKILL.md#按问题选外部参考) | 当前技能 |
+| 方言架构与覆写规则 | dialect、触发边界、forest、泛化词不触发、新增方言 | [方言（按需加载）](SKILL.md#方言按需加载)、[方言架构](references/dialects/README.md) | 当前技能（参考） |
+| frosted-ui 方言 | frosted-ui、forest、白瓷、夜航、单层微雾面板、App A、Web B | [frosted-ui 入口](references/dialects/frosted-ui/README.md)、[参数规范](references/dialects/frosted-ui/spec.md) | 当前技能（参考） |
 | 常态可见与留余量 | 默认态、悬停余量、光影比例、触屏失效 | [可迁移设计判断](references/design-judgments.md#一常态可见且给交互反馈留余量) | 当前技能（参考） |
 | 动作与持续状态 | Action、Selected、禁用、忙碌、确认回执 | [可迁移设计判断](references/design-judgments.md#二动作与持续状态分离) | 当前技能（参考） |
 | 文字、图标、命中范围与间距 | tabular-nums、等宽、图标线宽、热区、列宽 | [可迁移设计判断](references/design-judgments.md#三文字图标点击范围与间距) | 当前技能（参考） |

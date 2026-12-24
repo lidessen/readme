@@ -11,6 +11,7 @@
 - 增量核对：2026-12-24（新增 frosted-ui 技能入口与规范参考全文；其他来源未重新核对）
 - 增量核对 2026-12-24（更新 frosted-ui 交互状态与实现参数，其他来源未重新核对）
 - 增量核对：`08ba05f` / 2026-12-24（基线；核对新增 visual-language 入口、参考与原则索引全文及技能入口清单，其他来源未重新核对）
+- 增量核对：`9504baf` / 2026-12-24（将 frosted-ui 合并为 visual-language 按需方言，移除独立入口，更新链接、触发边界与技能计数；其他来源未重新核对）
 - 维护：[principles-index](skills/principles-index/SKILL.md)（收录标准、状态口径与刷新流程见该技能）
 
 这是本仓库哲学、方法论与原则的检索工具（finding aid）。每条 = 主题、鉴别性搜索关键词、来源位置
@@ -20,7 +21,7 @@
 
 ## 范围
 
-- 技能入口共 30 个：已核对入口清单。语义阅读范围见各次核对记录。`theory/` 一级材料、想法文件和归档说明有全文阅读报告；归档中其余 20 个文件仅采集标题，未逐篇读正文。
+- 技能入口共 29 个：已核对入口清单。语义阅读范围见各次核对记录。`theory/` 一级材料、想法文件和归档说明有全文阅读报告；归档中其余 20 个文件仅采集标题，未逐篇读正文。
 - `notes/` 共 12 篇中文原文：原有 11 篇有全文阅读报告，新增首页标题字体短文已全文核对；`blog/` 4 篇草稿有全文阅读报告。按收录标准选择相关入口。`blog/_02` 仅有标题，无正文。
 - 未逐条收录：各技能 `references/` 的其余文件（需要时打开对应目录）、与原则无关的个人观察类短想法、图片资产、构建与站点配置。
 - 译文 `notes/*.en.md` 是派生副本（frontmatter `translation.source` 记录原文哈希），不作为独立来源。
@@ -139,12 +140,12 @@
 | 主题 | 搜索关键词 | 来源 | 状态 |
 | --- | --- | --- | --- |
 | 界面设计：真实关系、立场与语言 | 视觉层级、交互、后果 | [skills/interface-design/SKILL.md § 理论用于改变判断](skills/interface-design/SKILL.md#理论用于改变判断) | 当前技能 |
-| 视觉语言的场景推导与验证 | visual-language、层级、材质、状态叠加、主题令牌、预览职责 | [技能入口 § 先分清三层（不混为一谈）](skills/visual-language/SKILL.md#先分清三层不混为一谈)、[技能原则索引](skills/visual-language/PRINCIPLES-INDEX.md) | 当前技能 |
+| 视觉语言的场景推导与验证 | visual-language、层级、材质、状态叠加、主题令牌、方言架构、触发边界 | [技能入口 § 先分清三层（不混为一谈）](skills/visual-language/SKILL.md#先分清三层不混为一谈)、[方言架构](skills/visual-language/references/dialects/README.md)、[技能原则索引](skills/visual-language/PRINCIPLES-INDEX.md) | 当前技能 |
 | 首页标题字体选择与试排 | 字体角色、真实页面比较、测量与判断及检查范围 | [notes/2026-11-23-235432-hero-type-selection.md § 用真实页面比较](notes/2026-11-23-235432-hero-type-selection.md#用真实页面比较) | 短想法 |
 | UI 分批改善 | 任务动线、风格复验 | [skills/ui-improvement/SKILL.md § 从画面判断缺口在哪一层](skills/ui-improvement/SKILL.md#从画面判断缺口在哪一层) | 当前技能 |
-| 单层微雾面板 UI 视觉语言（白瓷/夜航，App A / Web B） | frosted-ui、连续光场、贴面信息、三成静止边缘 | [skills/frosted-ui/SKILL.md § 四条核心不变量](skills/frosted-ui/SKILL.md#四条核心不变量) | 当前技能 |
-| 单层微雾面板色值、交互材质、A/B 分叉、未见组件推演与失误修正 | sRGB、tabular-nums、focus-visible、夜航蓝黑、嵌套滚动 | [frosted-ui spec.md § 二、色彩与底材](skills/frosted-ui/references/spec.md#二色彩与底材) | 当前技能（参考） |
-| 单层微雾面板的交互状态 | 悬停靠光、选中靠色、按下收光、焦点靠轮廓、选中滑移 | [frosted-ui spec.md § 三、按钮与交互材质](skills/frosted-ui/references/spec.md#三按钮与交互材质) | 当前技能（参考） |
+| 单层微雾面板方言（白瓷/夜航，App A / Web B） | frosted-ui、forest、连续光场、贴面信息、三成静止边缘 | [frosted-ui 方言入口 § 四条方言不变量](skills/visual-language/references/dialects/frosted-ui/README.md#四条方言不变量) | 当前技能（参考） |
+| 单层微雾面板色值、交互材质、A/B 分叉、未见组件推演与失误修正 | sRGB、tabular-nums、focus-visible、夜航蓝黑、嵌套滚动 | [frosted-ui spec.md § 二、色彩与底材](skills/visual-language/references/dialects/frosted-ui/spec.md#二色彩与底材) | 当前技能（参考） |
+| 单层微雾面板的交互状态 | 悬停靠光、选中靠色、按下收光、焦点靠轮廓、选中滑移 | [frosted-ui spec.md § 三、按钮与交互材质](skills/visual-language/references/dialects/frosted-ui/spec.md#三按钮与交互材质) | 当前技能（参考） |
 
 ## 七、仓库治理与来源
 
