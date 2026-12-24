@@ -41,12 +41,12 @@ metadata:
 
 ## 参考样板
 
-[交互状态图](references/states.png)和[交互演示](references/interaction.mp4)补充交互细节与动效依据。下方四张样板展示同一套结构在 A/B 与浅深主题下的材质和排版，画面中 `Gateway` 与 `Overview` 处于选中态、`Routes` 处于悬停态。点击图片可打开原图。
+[交互状态图](references/states.png)和[交互演示](references/interaction.mp4)补充交互细节与动效依据。下方四张样板展示同一套结构在 A/B 与浅深主题下的材质和排版，画面中 `Gateway` 与 `Overview` 处于选中态、`Routes` 处于悬停态。点击图片可打开仓库原图。离线时直接查看本技能 `references/` 下的 `app-light.jpg`、`app-dark.jpg`、`web-light.jpg` 和 `web-dark.jpg`。
 
 | 变体 | 白瓷浅色 | 夜航深色 |
 | --- | --- | --- |
-| A · 紧凑 App | [![A 白瓷](references/app-light.jpg)](references/app-light.jpg) | [![A 夜航](references/app-dark.jpg)](references/app-dark.jpg) |
-| B · 阅读优先 Web | [![B 白瓷](references/web-light.jpg)](references/web-light.jpg) | [![B 夜航](references/web-dark.jpg)](references/web-dark.jpg) |
+| A · 紧凑 App | [![A 白瓷](https://raw.githubusercontent.com/lidessen/readme/main/skills/frosted-ui/references/app-light.jpg)](https://raw.githubusercontent.com/lidessen/readme/main/skills/frosted-ui/references/app-light.jpg) | [![A 夜航](https://raw.githubusercontent.com/lidessen/readme/main/skills/frosted-ui/references/app-dark.jpg)](https://raw.githubusercontent.com/lidessen/readme/main/skills/frosted-ui/references/app-dark.jpg) |
+| B · 阅读优先 Web | [![B 白瓷](https://raw.githubusercontent.com/lidessen/readme/main/skills/frosted-ui/references/web-light.jpg)](https://raw.githubusercontent.com/lidessen/readme/main/skills/frosted-ui/references/web-light.jpg) | [![B 夜航](https://raw.githubusercontent.com/lidessen/readme/main/skills/frosted-ui/references/web-dark.jpg)](https://raw.githubusercontent.com/lidessen/readme/main/skills/frosted-ui/references/web-dark.jpg) |
 
 先按使用方式与主题选一张样板，再对比同一主题下的 A/B，以及同一变体的浅色与深色。复现连续底材、清晰排版与轻薄控件的质感即可，数据、标志和布局按实际产品需求设计，无需照搬样板的数据、标志或五列布局。未对照实际样板前，不要宣称已完成样板级视觉对齐。
 
