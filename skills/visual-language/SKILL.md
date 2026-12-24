@@ -45,7 +45,7 @@ metadata:
 - **六个前置问题（可选思考透镜）**：方向未定或重设计时，可用来厘清①用户先读什么、②空间和材质、③信息怎样存在、④什么显得可操作、⑤怎样反馈、⑥放弃什么，并顺带想清每个取舍的补偿与失效边界。详见 [推导工具、九维参考与比较原则](references/derivation-and-dimensions.md)。
 - **九个联动维度（可选坐标系）**：空间、材质、色彩、排印、密度、几何、深度、状态、动态。成组探索时用来检查彼此是否协调（避免只动阴影而忽略其余关系）；定位某个具体问题时，也可以只调整相关的一项或几项。详见 [九维参考与跨维联动](references/derivation-and-dimensions.md#三九维参考与跨维联动)。
 - **对比与归因**：比较方案时尽量保持同内容、同视口、同状态，把**可感知变化**与**任务价值**分开看，留住基线、反例与无收益尝试；没收益就退回基线。
-- **按需验证**：只验证本次牵涉的控件与组合（按钮、输入、选择器、开关、Tabs、表格、弹层、工具栏、Agent 动态报表）；按风险选用相邻三态并发、同项叠加、无阴影降级、去掉专用 CSS、换数据复验等检查。详见 [方向对照、控件族与组合辨析](references/styles-and-controls.md) 与 [场景推演、数据报表与验证](references/scenarios-and-validation.md)。
+- **按需验证**：只验证本次牵涉的控件与组合（按钮、输入、选择器、开关、Tabs、表格、弹层、工具栏、Agent 动态报表）；按风险选用易混淆对照并排、相邻三态并发、同项叠加、选择类三层值链路、强制失败回退、无阴影降级、去掉专用 CSS、换数据复验等检查。详见 [方向对照、控件族与组合辨析](references/styles-and-controls.md) 与 [场景推演、数据报表与验证](references/scenarios-and-validation.md)。
 
 ## 六条核心判断（可检验、有边界）
 
@@ -75,8 +75,8 @@ metadata:
 | --- | --- |
 | 可选六问、补偿与失效、九维参考与联动、探索/归因与比较原则、完整推导示范 | [推导工具、九维参考与比较原则](references/derivation-and-dimensions.md) |
 | 六条核心判断推导、暗色独立分层、无阴影替代矩阵 | [可迁移设计判断](references/design-judgments.md) |
-| 精密工具 / 微光材质 / 现代平面对照、三态防碰撞反例、Tabs vs 分段、常见控件族与组合 | [方向对照、控件族与组合辨析](references/styles-and-controls.md) |
-| 空间与材质回退、三态并发、按模式验证重点、去掉专用 CSS 检验、换数据复验 | [场景推演、数据报表与验证](references/scenarios-and-validation.md) |
+| 精密工具 / 微光材质 / 现代平面对照、三态防碰撞反例、易混淆对照与假差异、选择类三层值、Tabs vs 分段、常见控件族与组合 | [方向对照、控件族与组合辨析](references/styles-and-controls.md) |
+| 空间与材质回退、三态并发、易混淆并排换位、选择类三层值链路、强制失败回退、按模式验证重点、去掉专用 CSS 检验、换数据复验 | [场景推演、数据报表与验证](references/scenarios-and-validation.md) |
 | Apple / Mica / Linear 整理及 Geist / Stripe / Radix / Material / Carbon 待研究方向 | [参考研究](references/reference-research.md) |
 | 实践后校准：记录证据/反例/下一未知、三路回写判定（通用/方言/项目）与脱敏边界 | [实践后交接与回写](references/handoff-and-writeback.md) |
 | 按需加载方言的覆写约定与新增步骤（内置 `frosted-ui`） | [方言架构](references/dialects/README.md) |

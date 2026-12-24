@@ -179,7 +179,7 @@
 ## 延伸阅读
 
 - 六条可检验设计判断、暗色独立分层与无阴影替代矩阵：[可迁移设计判断](design-judgments.md)
-- 三方向对按钮与 Tabs 的详细对照、五类核心控件族与常见组合：[方向对照、控件族与组合辨析](styles-and-controls.md)
+- 三方向对按钮与 Tabs 的详细对照、易混淆对照组与假差异、选择类三层值、五类核心控件族与常见组合：[方向对照、控件族与组合辨析](styles-and-controls.md)
 - 压力测试、无专用 CSS 检验与换数据复验：[场景推演、数据报表与验证](scenarios-and-validation.md)
 - 外部系统参考（已整理与待研究）：[参考研究](reference-research.md)
 - 实践完成后如何沉淀与归位：[实践后交接与回写](handoff-and-writeback.md)
