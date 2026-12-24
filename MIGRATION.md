@@ -8,6 +8,10 @@
 `meow-design` 更名为 `interface-design`，职责是界面的视觉层级、比例、排版和交互打磨，
 不承担软件架构评审。名称、Frontmatter 和活动引用随之调整，Meowland 专属上下文留在项目。
 
+`visual-language` 将界面打磨中的场景推导、状态复验与主题边界整理为独立方法，
+适用于普通产品及 Meowland 一类组件库。项目的组件契约、主题参数与预览实现由项目维护；
+Apple、Microsoft 与 Linear 原文及其适用条件见[场景推演与验证](skills/visual-language/references/scenarios-and-validation.md)。
+
 测试、依赖维护和现场评估材料来自 Rossovia 固定提交
 `5150fe39aa8968fbc2c7efdbeb7a8fda0d629a9a`：
 
