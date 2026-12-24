@@ -12,6 +12,7 @@
 - 增量核对 2026-12-24（更新 frosted-ui 交互状态与实现参数，其他来源未重新核对）
 - 增量核对：`08ba05f` / 2026-12-24（基线；核对新增 visual-language 入口、参考与原则索引全文及技能入口清单，其他来源未重新核对）
 - 增量核对：`9504baf` / 2026-12-24（将 frosted-ui 合并为 visual-language 按需方言，移除独立入口，更新链接、触发边界与技能计数；其他来源未重新核对）
+- 增量核对：`980265c` / 2026-12-24（固化 visual-language 推导主路径、三模式、六问、九维联动、探索/诊断比较纪律、控件族与组合、参考研究及实践后交接回写；其他来源未重新核对）
 - 维护：[principles-index](skills/principles-index/SKILL.md)（收录标准、状态口径与刷新流程见该技能）
 
 这是本仓库哲学、方法论与原则的检索工具（finding aid）。每条 = 主题、鉴别性搜索关键词、来源位置
@@ -140,7 +141,7 @@
 | 主题 | 搜索关键词 | 来源 | 状态 |
 | --- | --- | --- | --- |
 | 界面设计：真实关系、立场与语言 | 视觉层级、交互、后果 | [skills/interface-design/SKILL.md § 理论用于改变判断](skills/interface-design/SKILL.md#理论用于改变判断) | 当前技能 |
-| 视觉语言的场景推导与验证 | visual-language、层级、材质、状态叠加、主题令牌、方言架构、触发边界 | [技能入口 § 先分清三层（不混为一谈）](skills/visual-language/SKILL.md#先分清三层不混为一谈)、[方言架构](skills/visual-language/references/dialects/README.md)、[技能原则索引](skills/visual-language/PRINCIPLES-INDEX.md) | 当前技能 |
+| 视觉语言的任务推导、九维联动与验证 | visual-language、六问、九维联动、fix/polish/redesign、探索与诊断、控件族、参考研究、交接回写、方言架构 | [技能入口 § 推导主路径](skills/visual-language/SKILL.md#推导主路径)、[推导与九维](skills/visual-language/references/derivation-and-dimensions.md)、[方向与控件](skills/visual-language/references/styles-and-controls.md)、[参考研究](skills/visual-language/references/reference-research.md)、[交接回写](skills/visual-language/references/handoff-and-writeback.md)、[方言架构](skills/visual-language/references/dialects/README.md)、[技能原则索引](skills/visual-language/PRINCIPLES-INDEX.md) | 当前技能 |
 | 首页标题字体选择与试排 | 字体角色、真实页面比较、测量与判断及检查范围 | [notes/2026-11-23-235432-hero-type-selection.md § 用真实页面比较](notes/2026-11-23-235432-hero-type-selection.md#用真实页面比较) | 短想法 |
 | UI 分批改善 | 任务动线、风格复验 | [skills/ui-improvement/SKILL.md § 从画面判断缺口在哪一层](skills/ui-improvement/SKILL.md#从画面判断缺口在哪一层) | 当前技能 |
 | 单层微雾面板方言（白瓷/夜航，App A / Web B） | frosted-ui、forest、连续光场、贴面信息、三成静止边缘 | [frosted-ui 方言入口 § 四条方言不变量](skills/visual-language/references/dialects/frosted-ui/README.md#四条方言不变量) | 当前技能（参考） |

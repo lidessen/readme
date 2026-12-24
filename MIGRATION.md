@@ -10,7 +10,7 @@
 
 `visual-language` 将界面打磨中的场景推导、状态复验与主题边界整理为独立方法，
 适用于普通产品及 Meowland 一类组件库。项目的组件契约、主题参数与预览实现由项目维护；
-Apple、Microsoft 与 Linear 原文及其适用条件见[场景推演与验证](skills/visual-language/references/scenarios-and-validation.md)。
+Apple、Microsoft 与 Linear 原文及其适用条件（及 Geist / Stripe / Radix / Material / Carbon 待研究方向）见[参考研究](skills/visual-language/references/reference-research.md)；场景验证见[场景推演与验证](skills/visual-language/references/scenarios-and-validation.md)。
 
 原独立技能 `frosted-ui` 已合并为 `visual-language` 下按需加载的方言，不再保留独立
 `SKILL.md` 入口；其理念、App A / Web B、白瓷/夜航参数规范、四张 JPG 样板、状态图与
