@@ -141,7 +141,7 @@
 | 主题 | 搜索关键词 | 来源 | 状态 |
 | --- | --- | --- | --- |
 | 界面设计：真实关系、立场与语言 | 视觉层级、交互、后果 | [skills/interface-design/SKILL.md § 理论用于改变判断](skills/interface-design/SKILL.md#理论用于改变判断) | 当前技能 |
-| 视觉语言的任务推导、九维联动与验证 | visual-language、六问、九维联动、fix/polish/redesign、探索与诊断、控件族、参考研究、交接回写、方言架构 | [技能入口 § 推导主路径](skills/visual-language/SKILL.md#推导主路径)、[推导与九维](skills/visual-language/references/derivation-and-dimensions.md)、[方向与控件](skills/visual-language/references/styles-and-controls.md)、[参考研究](skills/visual-language/references/reference-research.md)、[交接回写](skills/visual-language/references/handoff-and-writeback.md)、[方言架构](skills/visual-language/references/dialects/README.md)、[技能原则索引](skills/visual-language/PRINCIPLES-INDEX.md) | 当前技能 |
+| 视觉语言的任务推导、可选工具与验证 | visual-language、三层分离、fix/polish/redesign、可选六问、九维参考、同条件归因、保留基线、参考研究、交接回写、方言架构 | [技能入口 § 按需选用推导工具](skills/visual-language/SKILL.md#按需选用推导工具)、[推导工具与九维](skills/visual-language/references/derivation-and-dimensions.md)、[方向与控件](skills/visual-language/references/styles-and-controls.md)、[参考研究](skills/visual-language/references/reference-research.md)、[交接回写](skills/visual-language/references/handoff-and-writeback.md)、[方言架构](skills/visual-language/references/dialects/README.md)、[技能原则索引](skills/visual-language/PRINCIPLES-INDEX.md) | 当前技能 |
 | 首页标题字体选择与试排 | 字体角色、真实页面比较、测量与判断及检查范围 | [notes/2026-11-23-235432-hero-type-selection.md § 用真实页面比较](notes/2026-11-23-235432-hero-type-selection.md#用真实页面比较) | 短想法 |
 | UI 分批改善 | 任务动线、风格复验 | [skills/ui-improvement/SKILL.md § 从画面判断缺口在哪一层](skills/ui-improvement/SKILL.md#从画面判断缺口在哪一层) | 当前技能 |
 | 单层微雾面板方言（白瓷/夜航，App A / Web B） | frosted-ui、forest、连续光场、贴面信息、三成静止边缘 | [frosted-ui 方言入口 § 四条方言不变量](skills/visual-language/references/dialects/frosted-ui/README.md#四条方言不变量) | 当前技能（参考） |

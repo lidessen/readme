@@ -107,7 +107,7 @@ bun run check:workers
 | 在 Docker 中运行 Bun | [docker-bun](skills/docker-bun/SKILL.md) |
 | 评估计划续费与配额价值 | [plan-value-analysis](skills/plan-value-analysis/SKILL.md) |
 | 界面设计与改进 | [interface-design](skills/interface-design/SKILL.md)、[ui-improvement](skills/ui-improvement/SKILL.md) |
-| 从任务与视觉意图推导视觉语言（六问、九维联动、三模式、控件族与验证；当前可用方法，待实践验证；含按需方言 `frosted-ui`） | [visual-language](skills/visual-language/SKILL.md) |
+| 从任务与视觉意图推导并验证视觉语言（三层、三模式、可选六问与九维参考；当前可用方法，待实践验证；含按需方言 `frosted-ui`） | [visual-language](skills/visual-language/SKILL.md) |
 | 实机走查用户流和界面状态 | [ui-walkthrough](skills/ui-walkthrough/SKILL.md) |
 | 撰写项目文档 | [doc-writing](skills/doc-writing/SKILL.md) |
 | 写博客短想法、整理草稿、审校或配图 | [capture](skills/capture/SKILL.md)、[draft](skills/draft/SKILL.md)、[post-review](skills/post-review/SKILL.md)、[post-visual](skills/post-visual/SKILL.md) |
