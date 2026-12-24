@@ -9,6 +9,7 @@
 - 增量核对：`627ea85` / 2026-11-25（Workcells 技能入口与 README 中的工具状态；其他来源未重新核对）
 - 增量核对：2026-11-29（新增 Harness 控制理论全文与索引条目；其他来源未重新核对）
 - 增量核对：2026-12-24（新增 frosted-ui 技能入口与规范参考全文；其他来源未重新核对）
+- 增量核对 2026-12-24（更新 frosted-ui 交互状态与实现参数，其他来源未重新核对）
 - 维护：[principles-index](skills/principles-index/SKILL.md)（收录标准、状态口径与刷新流程见该技能）
 
 这是本仓库哲学、方法论与原则的检索工具（finding aid）。每条 = 主题、鉴别性搜索关键词、来源位置
@@ -141,6 +142,7 @@
 | UI 分批改善 | 任务动线、风格复验 | [skills/ui-improvement/SKILL.md § 从画面判断缺口在哪一层](skills/ui-improvement/SKILL.md#从画面判断缺口在哪一层) | 当前技能 |
 | 单层微雾面板 UI 视觉语言（白瓷/夜航，App A / Web B） | frosted-ui、连续光场、贴面信息、三成静止边缘 | [skills/frosted-ui/SKILL.md § 四条核心不变量](skills/frosted-ui/SKILL.md#四条核心不变量) | 当前技能 |
 | 单层微雾面板色值、交互材质、A/B 分叉、未见组件推演与失误修正 | sRGB、tabular-nums、focus-visible、夜航蓝黑、嵌套滚动 | [frosted-ui spec.md § 二、色彩与底材](skills/frosted-ui/references/spec.md#二色彩与底材) | 当前技能（参考） |
+| 单层微雾面板的交互状态 | 悬停靠光、选中靠色、按下收光、焦点靠轮廓、选中滑移 | [frosted-ui spec.md § 三、按钮与交互材质](skills/frosted-ui/references/spec.md#三按钮与交互材质) | 当前技能（参考） |
 
 ## 七、仓库治理与来源
 
