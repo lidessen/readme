@@ -1,6 +1,6 @@
 # Frosted UI · 单层微雾面板方言
 
-> 本文是 [visual-language](../../../SKILL.md) 下按需加载的**方言（dialect）**，不是独立技能。仅当用户明确点名 `frosted-ui`（含常见口语或误拼 `forest`）、**白瓷**、**夜航**或**单层微雾面板**时启用；“精致”“现代”“高级感”等泛化诉求不启用本方言。
+> 本文是 [visual-language](../../../SKILL.md) 下按需加载的**方言（dialect）**，不是独立技能。仅当用户明确点名 `frosted-ui`（也接受明确指代本方言的 `forest`）、**白瓷**、**夜航**或**单层微雾面板**时启用；“精致”“现代”“高级感”等泛化诉求不启用本方言。
 >
 > 通用设计原则（三层分离、动作/状态分离、暗色不反相、相邻三态防碰撞、Tabs vs 分段、无阴影回退、数据报表验证）以主技能为准，不在此重复。方言优先级与覆写约定见 [方言架构](../README.md)。
 
@@ -55,7 +55,7 @@
 
 ## 参考样板
 
-[交互状态图](states.png)和[交互演示](interaction.mp4)补充交互细节与动效依据。下方四张样板展示同一套结构在 A/B 与浅深主题下的材质和排版，画面中 `Gateway` 与 `Overview` 处于选中态、`Routes` 处于悬停态。点击图片可打开仓库原图。离线时直接查看本目录的 [app-light.jpg](app-light.jpg)、[app-dark.jpg](app-dark.jpg)、[web-light.jpg](web-light.jpg) 和 [web-dark.jpg](web-dark.jpg)。
+[交互状态图](https://github.com/lidessen/readme/blob/main/skills/visual-language/references/dialects/frosted-ui/states.png)和[交互演示](https://github.com/lidessen/readme/blob/main/skills/visual-language/references/dialects/frosted-ui/interaction.mp4)展示选中、悬停与切换过程。离线可打开同目录的 [states.png](states.png) 和 [interaction.mp4](interaction.mp4)。下方四张样板展示同一套结构在 A/B 与浅深主题下的材质和排版，画面中 `Gateway` 与 `Overview` 处于选中态、`Routes` 处于悬停态。点击图片可打开仓库原图。离线时直接查看本目录的 [app-light.jpg](app-light.jpg)、[app-dark.jpg](app-dark.jpg)、[web-light.jpg](web-light.jpg) 和 [web-dark.jpg](web-dark.jpg)。
 
 | 变体 | 白瓷浅色 | 夜航深色 |
 | --- | --- | --- |

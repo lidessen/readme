@@ -1,4 +1,4 @@
-# 视觉方言（Dialects）：按需加载的可替换决策包
+# 视觉方言的选用与扩展
 
 `visual-language` 默认从场景、任务与感知关系推导通用视觉语言；**方言（dialect）**是其中一种已校准、可按需加载、可整体替换的**成套表现层决策**。方言不是独立技能，也不另建 `SKILL.md` 入口。
 
@@ -11,7 +11,7 @@
 
 冲突时按以下优先级收敛：
 
-1. **项目显式契约与既有令牌**（当前产品的组件规范、无障碍要求、品牌资产与用户明确覆盖）。
+1. **当前任务的明确要求与适用的项目约束**。沿用现有组件规范、无障碍要求与品牌资产，按明确的改版范围调整已有令牌。
 2. **用户点名的方言**（只覆写层 3 的成套表现手法与特定变体约定）。
 3. **`visual-language` 通用默认**（约束层 1 与层 2，并在未指定方言或方言未覆盖处提供推导依据）。
 
@@ -39,7 +39,7 @@
 
 | 方言 | 点名触发词（含容错） | 适用与不适用 | 入口 |
 | --- | --- | --- | --- |
-| `frosted-ui` | `frosted-ui`、`forest`（口语或误拼容错）、白瓷、夜航、单层微雾面板 | 高频常驻工具（App A）或阅读优先界面（Web B）；不适用于终端 TUI、营销着陆页或高对比实体卡片风格 | [frosted-ui/README.md](frosted-ui/README.md) |
+| `frosted-ui` | `frosted-ui`、`forest`（仅在指代此方言时）、白瓷、夜航、单层微雾面板 | 高频常驻工具（App A）或阅读优先界面（Web B）；不适用于终端 TUI、营销着陆页或高对比实体卡片风格 | [frosted-ui/README.md](frosted-ui/README.md) |
 
 ## 新增下一种方言
 
@@ -49,4 +49,4 @@
 2. **只写差异与覆写**：在 `README.md` 开头列出触发词、适用/不适用、以及对上述 6 个覆写槽位的具体取值；通用原则（三层分离、动作/状态分离、暗色不反相、Tabs vs 分段、无阴影降级、报表验证）一律用相对链接指回 `../../`，不要复制到方言文档里。
 3. **固定资源约定**：若方言含本地图片，在 Markdown 正文内联图片中使用仓库 GitHub raw URL（避免 Meowpress 静态构建把本地图片当导入处理），同时在正文中给出真实的离线相对路径链接，确保离线环境同样可读。
 4. **登记触发边界**：在上表和 [SKILL.md](../../SKILL.md) 的方言表中登记该方言名称、触发词与排除项，并在主技能 frontmatter `description` 中仅保留精简点名触发边界，确保泛化审美词不会误触发。
-5. **验证引用与去重**：用 [principles-index](../../../principles-index/SKILL.md) 的 `check_index.py` 校验新增文件的相对链接与锚点，并更新仓库根 `PRINCIPLES-INDEX.md` 与本技能的 [PRINCIPLES-INDEX.md](../../PRINCIPLES-INDEX.md)；同时确认 `skills/` 下仍只有一个 `visual-language/SKILL.md`。
+5. **验证引用与去重**：在源码仓库中用 `skills/principles-index/scripts/check_index.py` 校验新增文件的相对链接与锚点，并更新仓库根 `PRINCIPLES-INDEX.md` 与本技能的 [PRINCIPLES-INDEX.md](../../PRINCIPLES-INDEX.md)；同时确认 `skills/` 下仍只有一个 `visual-language/SKILL.md`。

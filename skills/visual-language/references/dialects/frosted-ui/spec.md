@@ -4,7 +4,7 @@
 
 ## 参考样板清单
 
-[交互状态图](states.png)和[交互演示](interaction.mp4)补充交互细节与动效依据。下方四张样板展示同一界面在 A/B 与浅深主题下的材质和排版，画面中 `Gateway` 与 `Overview` 处于选中态、`Routes` 处于悬停态。
+[交互状态图](https://github.com/lidessen/readme/blob/main/skills/visual-language/references/dialects/frosted-ui/states.png)和[交互演示](https://github.com/lidessen/readme/blob/main/skills/visual-language/references/dialects/frosted-ui/interaction.mp4)展示选中、悬停与切换过程。离线可打开同目录的 [states.png](states.png) 和 [interaction.mp4](interaction.mp4)。下方四张样板展示同一界面在 A/B 与浅深主题下的材质和排版，画面中 `Gateway` 与 `Overview` 处于选中态、`Routes` 处于悬停态。
 
 对照材质与排版时，先按使用方式和主题选用样板，再比较同主题的 A/B 和同变体的浅色与深色。数据、标志和布局按产品需求设计，无需照搬样板。有条件时用同尺寸截图并排确认效果。
 

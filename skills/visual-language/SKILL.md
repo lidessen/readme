@@ -1,6 +1,6 @@
 ---
 name: visual-language
-description: 默认从场景、任务与感知关系推导通用的视觉表达，决策配色、排版密度、形态、材质光影与状态表达，并在多风格对照、状态叠加和数据报表中验证取舍。用于产品界面、组件库、多主题系统、样式选型与 Agent 组装报表；仅当用户明确点名 frosted-ui（含常见口语或误拼 forest）、白瓷、夜航、单层微雾面板等既有方言时，才按需加载对应方言规范，通用的“精致”“现代”“高级感”等泛化诉求不触发任何具体方言。全流程信息架构设计用 interface-design。
+description: 为产品界面、组件库、多主题系统和 Agent 生成的报表设计与验证视觉语言，处理配色、排版、密度、形态、光影和交互状态。默认从任务推导。点名 frosted-ui、白瓷、夜航或单层微雾面板时加载相应方言。forest 仅在明确指代该方言时适用。
 metadata:
   short-description: 推导并验证界面的视觉语言
   lang: zh
@@ -52,13 +52,13 @@ metadata:
 
 ## 方言（按需加载）
 
-**默认是通用推导**。未明确点名方言时，按上述流程从场景与任务推导视觉表达；用户只说“精致”“现代”“高级感”“干净”等泛化词时，**绝不**自动启用任何方言。
+方言是一套可复用的视觉选择。默认从任务和已有界面推导。“现代”“精致”或“森林配色”等描述不指定方言。用户只想借用某个做法时，只迁移对应关系，例如给悬停保留反馈余量。
 
-只有用户明确点名某个方言（含其变体名或常见口语/误拼）时，才按需加载对应方言目录。冲突优先级：**项目显式规范/既有令牌 > 点名的方言（仅覆写层 3）> 本技能通用默认**；任何方言不得破坏层 1（语义与行为）与层 2（感知关系）。
+用户选定方言后，沿用其配色、尺度和状态表达，保留控件语义与可辨识度。具体任务中的明确要求优先。若已有项目约束与方言参数冲突，按实际使用条件调整并说明差异。
 
 | 方言 | 触发词（含容错） | 适用与不适用 | 入口 |
 | --- | --- | --- | --- |
-| `frosted-ui` | `frosted-ui`、`forest`（口语或误拼容错）、白瓷、夜航、单层微雾面板 | 高频常驻工具（App A）或阅读优先界面（Web B）；不适用于终端 TUI、营销着陆页或高对比实体卡片风格 | [frosted-ui 方言](references/dialects/frosted-ui/README.md) |
+| `frosted-ui` | `frosted-ui`、`forest`（仅在指代此方言时）、白瓷、夜航、单层微雾面板 | 高频常驻工具（App A）或阅读优先界面（Web B）；不适用于终端 TUI、营销着陆页或高对比实体卡片风格 | [本地方言说明](references/dialects/frosted-ui/README.md) · [在线样板](https://github.com/lidessen/readme/blob/main/skills/visual-language/references/dialects/frosted-ui/README.md) |
 
 方言的覆写槽位、优先级细则与新增下一种方言的步骤见 [方言架构与新增指南](references/dialects/README.md)。
 
@@ -74,4 +74,4 @@ metadata:
 
 交付应交代：**现场证据与约束 → 三层分离的决定（保留了什么语义/关系、选择了哪组表现手法及是否启用某方言）→ 依据与代价 → 何时失效/重选 → 已验证范围与未实测范围**。
 
-本技能可脱离其他技能独立落地。需要梳理整页信息架构与任务流时，可按需配合 [interface-design](https://github.com/lidessen/readme/blob/main/skills/interface-design/SKILL.md)；仅在用户明确点名 `frosted-ui` / `forest` / 白瓷 / 夜航 / 单层微雾面板时，才按需加载 [frosted-ui 方言](references/dialects/frosted-ui/README.md)。
+本技能可脱离其他技能独立落地。需要梳理整页信息架构与任务流时，可按需配合 [interface-design](https://github.com/lidessen/readme/blob/main/skills/interface-design/SKILL.md)。
