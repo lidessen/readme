@@ -8,6 +8,7 @@
 - 增量核对：`be52c00` / 2026-11-25（新增首页标题字体短文全文与 `notes/` 中文原文清单；其他来源未重新核对）
 - 增量核对：`627ea85` / 2026-11-25（Workcells 技能入口与 README 中的工具状态；其他来源未重新核对）
 - 增量核对：2026-11-29（新增 Harness 控制理论全文与索引条目；其他来源未重新核对）
+- 增量核对：2026-12-24（新增 frosted-ui 技能入口与规范参考全文；其他来源未重新核对）
 - 维护：[principles-index](skills/principles-index/SKILL.md)（收录标准、状态口径与刷新流程见该技能）
 
 这是本仓库哲学、方法论与原则的检索工具（finding aid）。每条 = 主题、鉴别性搜索关键词、来源位置
@@ -138,6 +139,8 @@
 | 界面设计：真实关系、立场与语言 | 视觉层级、交互、后果 | [skills/interface-design/SKILL.md § 理论用于改变判断](skills/interface-design/SKILL.md#理论用于改变判断) | 当前技能 |
 | 首页标题字体选择与试排 | 字体角色、真实页面比较、测量与判断及检查范围 | [notes/2026-11-23-235432-hero-type-selection.md § 用真实页面比较](notes/2026-11-23-235432-hero-type-selection.md#用真实页面比较) | 短想法 |
 | UI 分批改善 | 任务动线、风格复验 | [skills/ui-improvement/SKILL.md § 从画面判断缺口在哪一层](skills/ui-improvement/SKILL.md#从画面判断缺口在哪一层) | 当前技能 |
+| 单层微雾面板 UI 视觉语言（白瓷/夜航，App A / Web B） | frosted-ui、连续光场、贴面信息、三成静止边缘 | [skills/frosted-ui/SKILL.md § 四条核心不变量](skills/frosted-ui/SKILL.md#四条核心不变量) | 当前技能 |
+| 单层微雾面板色值、交互材质、A/B 分叉、未见组件推演与失误修正 | sRGB、tabular-nums、focus-visible、夜航蓝黑、嵌套滚动 | [frosted-ui spec.md § 二、色彩与底材](skills/frosted-ui/references/spec.md#二色彩与底材) | 当前技能（参考） |
 
 ## 七、仓库治理与来源
 
