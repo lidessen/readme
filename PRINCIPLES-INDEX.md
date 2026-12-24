@@ -139,7 +139,7 @@
 | 主题 | 搜索关键词 | 来源 | 状态 |
 | --- | --- | --- | --- |
 | 界面设计：真实关系、立场与语言 | 视觉层级、交互、后果 | [skills/interface-design/SKILL.md § 理论用于改变判断](skills/interface-design/SKILL.md#理论用于改变判断) | 当前技能 |
-| 视觉语言的场景推导与验证 | visual-language、层级、材质、状态叠加、主题令牌、预览职责 | [技能入口 § 从场景推导视觉选择](skills/visual-language/SKILL.md#从场景推导视觉选择)、[技能原则索引](skills/visual-language/PRINCIPLES-INDEX.md) | 当前技能 |
+| 视觉语言的场景推导与验证 | visual-language、层级、材质、状态叠加、主题令牌、预览职责 | [技能入口 § 先分清三层（不混为一谈）](skills/visual-language/SKILL.md#先分清三层不混为一谈)、[技能原则索引](skills/visual-language/PRINCIPLES-INDEX.md) | 当前技能 |
 | 首页标题字体选择与试排 | 字体角色、真实页面比较、测量与判断及检查范围 | [notes/2026-11-23-235432-hero-type-selection.md § 用真实页面比较](notes/2026-11-23-235432-hero-type-selection.md#用真实页面比较) | 短想法 |
 | UI 分批改善 | 任务动线、风格复验 | [skills/ui-improvement/SKILL.md § 从画面判断缺口在哪一层](skills/ui-improvement/SKILL.md#从画面判断缺口在哪一层) | 当前技能 |
 | 单层微雾面板 UI 视觉语言（白瓷/夜航，App A / Web B） | frosted-ui、连续光场、贴面信息、三成静止边缘 | [skills/frosted-ui/SKILL.md § 四条核心不变量](skills/frosted-ui/SKILL.md#四条核心不变量) | 当前技能 |
