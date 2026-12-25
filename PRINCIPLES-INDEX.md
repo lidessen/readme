@@ -21,6 +21,7 @@
 - 增量核对：`e9677b5` / 2026-12-25（基线；核对 visual-language 禁用时的保留值与两份索引的对应条目；其他来源未重新核对）
 - 增量核对：`2c53965` / 2026-12-25（基线；核对 visual-language 工具栏键盘焦点与选中态共存及对应索引；其他来源未重新核对）
 - 增量核对：`0e3788d` / 2026-12-25（基线；核对 visual-language 新增 Cuvii《字体排版》外部参考及两份索引；其他来源未重新核对）
+- 增量核对：`47b1b4b` / 2026-12-25（基线；核对 visual-language 的断点排印、回退字体与窄列读数验证及对应索引；其他来源未重新核对）
 - 维护：[principles-index](skills/principles-index/SKILL.md)（收录标准、状态口径与刷新流程见该技能）
 
 这是本仓库哲学、方法论与原则的检索工具（finding aid）。每条 = 主题、鉴别性搜索关键词、来源位置
@@ -154,6 +155,8 @@
 | 禁用时的保留值 | 偏好设置、单选、混合态、原生禁用、父级透明度、键盘焦点、重新启用 | [场景推演与验证 § 禁用时仍能辨认保留的值](skills/visual-language/references/scenarios-and-validation.md#禁用时仍能辨认保留的值) | 当前技能（参考） |
 | 工具栏的焦点与结果 | 方向键、互斥分段、叠加筛选、手动激活、结果核对、focus-visible、细内缘、overflow、防裁切、forced-colors、无阴影 | [方向与控件 § 工具栏](skills/visual-language/references/styles-and-controls.md#3-工具栏toolbar) | 当前技能（参考） |
 | 首页标题字体选择与试排 | 字体角色、真实页面比较、测量与判断及检查范围 | [notes/2026-11-23-235432-hero-type-selection.md § 用真实页面比较](notes/2026-11-23-235432-hero-type-selection.md#用真实页面比较) | 短想法 |
+| 断点两侧的排印层级 | 响应式断点、排印层级、段间距、宿主组件、扫读顺序、组内与组间 | [场景推演与验证 § 空间先服务阅读](skills/visual-language/references/scenarios-and-validation.md#空间先服务阅读) | 当前技能（参考） |
+| 等宽数字与窄列验证 | tabular-nums、回退字体、数位对齐、渲染宽度、窄列、长金额、单位换行 | [场景推演与验证 § 换数据复验矩阵](skills/visual-language/references/scenarios-and-validation.md#3-换数据复验矩阵data-swap-re-verification) | 当前技能（参考） |
 | 报表换数据复验 | 判断分离、总量与增量、基线缺失、用户排序、汇总粒度、下钻对象 | [场景推演与验证 § 换数据复验矩阵](skills/visual-language/references/scenarios-and-validation.md#3-换数据复验矩阵data-swap-re-verification) | 当前技能（参考） |
 | 报表主次、编码与窄屏读数 | 第一问、近邻读数、继续操作、量值柱截轴、增减条共用尺度、同尺度验证、可绘制长度、零点对齐、等绝对值、共同降级、未知与零、沿行比较、横向扫读、文字基线、纵向比较、行内图形让位、成组重排、标签归属、隐藏说明、窄屏抽样、省略位置、近旁注记、基线变化 | [场景推演与验证 § 报表的三层关系](skills/visual-language/references/scenarios-and-validation.md#1-先定报表的三层关系)、[换数据复验矩阵](skills/visual-language/references/scenarios-and-validation.md#3-换数据复验矩阵data-swap-re-verification) | 当前技能（参考） |
 | 逐层退出与焦点恢复 | 弹层、同页视图切换、详情返回、挂载时序、焦点落回 body | [方向与控件 § 弹层](skills/visual-language/references/styles-and-controls.md#2-弹层dialog--drawer--popover--menu) | 当前技能（参考） |
