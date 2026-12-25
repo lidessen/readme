@@ -23,6 +23,7 @@
 | 五类常见控件族 | 按钮、输入、选择器、开关、Tabs | [方向与控件](references/styles-and-controls.md#七核心控件族辨析按钮--输入--选择器--开关--tabs) | 当前技能（参考） |
 | 常见组合与交互面 | 表格、弹层、工具栏、Agent 动态报表 | [方向与控件](references/styles-and-controls.md#八常见组合与交互面表格--弹层--工具栏--agent-动态报表) | 当前技能（参考） |
 | 逐层退出与焦点恢复 | 弹层、同页视图切换、详情返回、挂载时序、焦点落回 body | [方向与控件](references/styles-and-controls.md#2-弹层dialog--drawer--popover--menu) | 当前技能（参考） |
+| 工具栏的焦点与结果 | 方向键、互斥分段、叠加筛选、手动激活、结果核对、focus-visible、细内缘、overflow、防裁切、forced-colors、无阴影 | [方向与控件 § 工具栏](references/styles-and-controls.md#3-工具栏toolbar) | 当前技能（参考） |
 | 常态可见与留余量 | 默认态、悬停余量、光影比例、触屏失效 | [可迁移设计判断](references/design-judgments.md#一常态可见且给交互反馈留余量) | 当前技能（参考） |
 | 动作与持续状态 | Action、Selected、禁用、忙碌、确认回执 | [可迁移设计判断](references/design-judgments.md#二动作与持续状态分离) | 当前技能（参考） |
 | 文字、图标、命中范围与间距 | tabular-nums、等宽、图标线宽、热区、列宽 | [可迁移设计判断](references/design-judgments.md#三文字图标点击范围与间距) | 当前技能（参考） |
