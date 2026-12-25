@@ -15,6 +15,7 @@
 - 增量核对：`980265c` / 2026-12-24（固化 visual-language 推导主路径、三模式、六问、九维联动、探索/诊断比较纪律、控件族与组合、参考研究及实践后交接回写；其他来源未重新核对）
 - 增量核对：`1e46cb2` / 2026-12-24（基线；核对 visual-language 的报表换数据复验、逐层退出与对应索引；其他来源未重新核对）
 - 增量核对：`fbc2b4c` / 2026-12-24（基线；核对 visual-language 报表编码与参照、窄屏抽样读数及基线变化检查与对应索引；其他来源未重新核对）
+- 增量核对：`c409911` / 2026-12-25（基线；核对 visual-language 同尺度比较图形验证与对应索引；其他来源未重新核对）
 - 维护：[principles-index](skills/principles-index/SKILL.md)（收录标准、状态口径与刷新流程见该技能）
 
 这是本仓库哲学、方法论与原则的检索工具（finding aid）。每条 = 主题、鉴别性搜索关键词、来源位置
@@ -146,7 +147,7 @@
 | 视觉语言的任务推导、可选工具与验证 | visual-language、三层分离、fix/polish/redesign、可选六问、九维参考、同条件归因、保留基线、参考研究、交接回写、方言架构 | [技能入口 § 按需选用推导工具](skills/visual-language/SKILL.md#按需选用推导工具)、[推导工具与九维](skills/visual-language/references/derivation-and-dimensions.md)、[方向与控件](skills/visual-language/references/styles-and-controls.md)、[参考研究](skills/visual-language/references/reference-research.md)、[交接回写](skills/visual-language/references/handoff-and-writeback.md)、[方言架构](skills/visual-language/references/dialects/README.md)、[技能原则索引](skills/visual-language/PRINCIPLES-INDEX.md) | 当前技能 |
 | 首页标题字体选择与试排 | 字体角色、真实页面比较、测量与判断及检查范围 | [notes/2026-11-23-235432-hero-type-selection.md § 用真实页面比较](notes/2026-11-23-235432-hero-type-selection.md#用真实页面比较) | 短想法 |
 | 报表换数据复验 | 判断分离、总量与增量、基线缺失、用户排序、汇总粒度、下钻对象 | [场景推演与验证 § 换数据复验矩阵](skills/visual-language/references/scenarios-and-validation.md#3-换数据复验矩阵data-swap-re-verification) | 当前技能（参考） |
-| 报表主次、编码与窄屏读数 | 第一问、近邻读数、继续操作、量值柱截轴、增减条共用尺度、未知与零、隐藏说明、窄屏抽样、省略位置、近旁注记、基线变化 | [场景推演与验证 § 报表的三层关系](skills/visual-language/references/scenarios-and-validation.md#1-先定报表的三层关系)、[换数据复验矩阵](skills/visual-language/references/scenarios-and-validation.md#3-换数据复验矩阵data-swap-re-verification) | 当前技能（参考） |
+| 报表主次、编码与窄屏读数 | 第一问、近邻读数、继续操作、量值柱截轴、增减条共用尺度、同尺度验证、可绘制长度、零点对齐、等绝对值、共同降级、未知与零、隐藏说明、窄屏抽样、省略位置、近旁注记、基线变化 | [场景推演与验证 § 报表的三层关系](skills/visual-language/references/scenarios-and-validation.md#1-先定报表的三层关系)、[换数据复验矩阵](skills/visual-language/references/scenarios-and-validation.md#3-换数据复验矩阵data-swap-re-verification) | 当前技能（参考） |
 | 逐层退出与焦点恢复 | 弹层、同页视图切换、详情返回、挂载时序、焦点落回 body | [方向与控件 § 弹层](skills/visual-language/references/styles-and-controls.md#2-弹层dialog--drawer--popover--menu) | 当前技能（参考） |
 | UI 分批改善 | 任务动线、风格复验 | [skills/ui-improvement/SKILL.md § 从画面判断缺口在哪一层](skills/ui-improvement/SKILL.md#从画面判断缺口在哪一层) | 当前技能 |
 | 单层微雾面板方言（白瓷/夜航，App A / Web B） | frosted-ui、forest、连续光场、贴面信息、三成静止边缘 | [frosted-ui 方言入口 § 四条方言不变量](skills/visual-language/references/dialects/frosted-ui/README.md#四条方言不变量) | 当前技能（参考） |
