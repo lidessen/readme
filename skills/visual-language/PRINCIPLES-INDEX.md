@@ -30,7 +30,7 @@
 | 暗色独立分层 | 不反相、蓝石墨、合成对比度 | [可迁移设计判断](references/design-judgments.md#五暗色独立分层) | 当前技能（参考） |
 | 无阴影表达状态 | 降级、回退、高对比、轮廓环、指示条 | [可迁移设计判断](references/design-judgments.md#六无阴影时同样表达状态) | 当前技能（参考） |
 | 空间与材质回退 | 对齐、分组、Liquid Glass、Mica、纯色回退 | [空间](references/scenarios-and-validation.md#空间先服务阅读)、[材质](references/scenarios-and-validation.md#材质要有任务与回退) | 当前技能（参考） |
-| 状态并发、模式验证与加压 | 手动激活、自动激活、易混淆并排、确认后果、可选附属操作、失败回退、fix/polish/redesign、压力测试 | [状态](references/scenarios-and-validation.md#操作状态要成组试)、[加压](references/scenarios-and-validation.md#用能推翻方案的场景加压) | 当前技能（参考） |
+| 状态并发、模式验证与加压 | 手动激活、自动激活、同项叠加、报错焦点、清单高亮、易混淆并排、确认后果、可选附属操作、失败回退、fix/polish/redesign、压力测试 | [状态](references/scenarios-and-validation.md#操作状态要成组试)、[加压](references/scenarios-and-validation.md#用能推翻方案的场景加压) | 当前技能（参考） |
 | 数据报表与验证 | 组装报表、无专用 CSS、换数据复验、量级、空值、判断分离、基线缺失、用户排序、汇总粒度、下钻对象、第一问、近邻读数、继续操作、量值柱截轴、增减条共用尺度、同尺度验证、可绘制长度、零点对齐、等绝对值、共同降级、未知与零、沿行比较、横向扫读、文字基线、纵向比较、行内图形让位、成组重排、标签归属、隐藏说明、窄屏抽样、省略位置、近旁注记、基线变化 | [报表组装](references/scenarios-and-validation.md#agent-组装数据报表与跨组件组合)、[三层关系](references/scenarios-and-validation.md#1-先定报表的三层关系)、[换数据复验](references/scenarios-and-validation.md#3-换数据复验矩阵data-swap-re-verification) | 当前技能（参考） |
 | 外部参考研究 | 问题、机制、失效边界、Apple、Mica、Linear、Geist、Stripe、Radix、Material、Carbon | [参考研究](references/reference-research.md) | 当前技能（参考；部分待研究） |
 | 实践后交接与回写 | 证据、反例、下一未知、通用方法、方言、留在项目、脱敏 | [实践后交接与回写](references/handoff-and-writeback.md) | 当前技能（参考） |
