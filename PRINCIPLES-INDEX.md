@@ -17,6 +17,7 @@
 - 增量核对：`fbc2b4c` / 2026-12-24（基线；核对 visual-language 报表编码与参照、窄屏抽样读数及基线变化检查与对应索引；其他来源未重新核对）
 - 增量核对：`c409911` / 2026-12-25（基线；核对 visual-language 同尺度比较图形验证与对应索引；其他来源未重新核对）
 - 增量核对：`e96e331` / 2026-12-25（基线；核对 visual-language 按比较方式对齐、沿行/纵向比较与宽变重排检查及对应索引；其他来源未重新核对）
+- 增量核对：`501fdc1` / 2026-12-25（基线；核对 visual-language 字段归属、有界步进及对应索引；其他来源未重新核对）
 - 维护：[principles-index](skills/principles-index/SKILL.md)（收录标准、状态口径与刷新流程见该技能）
 
 这是本仓库哲学、方法论与原则的检索工具（finding aid）。每条 = 主题、鉴别性搜索关键词、来源位置
@@ -146,6 +147,7 @@
 | --- | --- | --- | --- |
 | 界面设计：真实关系、立场与语言 | 视觉层级、交互、后果 | [skills/interface-design/SKILL.md § 理论用于改变判断](skills/interface-design/SKILL.md#理论用于改变判断) | 当前技能 |
 | 视觉语言的任务推导、可选工具与验证 | visual-language、三层分离、fix/polish/redesign、可选六问、九维参考、同条件归因、保留基线、参考研究、交接回写、方言架构 | [技能入口 § 按需选用推导工具](skills/visual-language/SKILL.md#按需选用推导工具)、[推导工具与九维](skills/visual-language/references/derivation-and-dimensions.md)、[方向与控件](skills/visual-language/references/styles-and-controls.md)、[参考研究](skills/visual-language/references/reference-research.md)、[交接回写](skills/visual-language/references/handoff-and-writeback.md)、[方言架构](skills/visual-language/references/dialects/README.md)、[技能原则索引](skills/visual-language/PRINCIPLES-INDEX.md) | 当前技能 |
+| 字段归属与步进状态验证 | 可见边缘、辅助信息、错误提示、有界步进、上下限、草稿态 | [场景推演与验证 § 空间先服务阅读](skills/visual-language/references/scenarios-and-validation.md#空间先服务阅读)、[操作状态要成组试](skills/visual-language/references/scenarios-and-validation.md#操作状态要成组试) | 当前技能（参考） |
 | 首页标题字体选择与试排 | 字体角色、真实页面比较、测量与判断及检查范围 | [notes/2026-11-23-235432-hero-type-selection.md § 用真实页面比较](notes/2026-11-23-235432-hero-type-selection.md#用真实页面比较) | 短想法 |
 | 报表换数据复验 | 判断分离、总量与增量、基线缺失、用户排序、汇总粒度、下钻对象 | [场景推演与验证 § 换数据复验矩阵](skills/visual-language/references/scenarios-and-validation.md#3-换数据复验矩阵data-swap-re-verification) | 当前技能（参考） |
 | 报表主次、编码与窄屏读数 | 第一问、近邻读数、继续操作、量值柱截轴、增减条共用尺度、同尺度验证、可绘制长度、零点对齐、等绝对值、共同降级、未知与零、沿行比较、横向扫读、文字基线、纵向比较、行内图形让位、成组重排、标签归属、隐藏说明、窄屏抽样、省略位置、近旁注记、基线变化 | [场景推演与验证 § 报表的三层关系](skills/visual-language/references/scenarios-and-validation.md#1-先定报表的三层关系)、[换数据复验矩阵](skills/visual-language/references/scenarios-and-validation.md#3-换数据复验矩阵data-swap-re-verification) | 当前技能（参考） |
