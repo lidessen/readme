@@ -24,6 +24,7 @@
 - 增量核对：`47b1b4b` / 2026-12-25（基线；核对 visual-language 的断点排印、回退字体与窄列读数验证及对应索引；其他来源未重新核对）
 - 增量核对：`e8c265e` / 2026-12-26（基线；核对 visual-language 的靠后页筛选、空态语义与恢复验证及对应索引；其他来源未重新核对）
 - 增量核对：`9d246c4` / 2026-12-26（基线；核对 visual-language 的跨页选择与批量作用范围验证及对应索引；其他来源未重新核对）
+- 增量核对：`d8ea306` / 2026-12-26（基线；核对 visual-language 原生小控件与重复语境验证及两份索引；其他来源未重新核对）
 - 维护：[principles-index](skills/principles-index/SKILL.md)（收录标准、状态口径与刷新流程见该技能）
 
 这是本仓库哲学、方法论与原则的检索工具（finding aid）。每条 = 主题、鉴别性搜索关键词、来源位置
@@ -154,6 +155,7 @@
 | 界面设计：真实关系、立场与语言 | 视觉层级、交互、后果 | [skills/interface-design/SKILL.md § 理论用于改变判断](skills/interface-design/SKILL.md#理论用于改变判断) | 当前技能 |
 | 视觉语言的任务推导、可选工具与验证 | visual-language、三层分离、fix/polish/redesign、可选六问、九维参考、同条件归因、保留基线、参考研究、外部参考、Cuvii、字体排版、交接回写、方言架构 | [技能入口 § 按需选用推导工具](skills/visual-language/SKILL.md#按需选用推导工具)、[推导工具与九维](skills/visual-language/references/derivation-and-dimensions.md)、[方向与控件](skills/visual-language/references/styles-and-controls.md)、[参考研究 § 已初步整理的参考](skills/visual-language/references/reference-research.md#一已初步整理的参考apple--mica--linear--cuvii)、[交接回写](skills/visual-language/references/handoff-and-writeback.md)、[方言架构](skills/visual-language/references/dialects/README.md)、[技能原则索引](skills/visual-language/PRINCIPLES-INDEX.md) | 当前技能 |
 | 字段归属与步进状态验证 | 可见边缘、辅助信息、错误提示、有界步进、上下限、草稿态 | [场景推演与验证 § 空间先服务阅读](skills/visual-language/references/scenarios-and-validation.md#空间先服务阅读)、[操作状态要成组试](skills/visual-language/references/scenarios-and-validation.md#操作状态要成组试) | 当前技能（参考） |
+| 原生小控件与重复语境 | 复选框、表格连续多行、整行高亮、实际显示尺寸、累积视觉重量、半选、原生绘制、渲染来源、命中区、forced-colors | [场景推演与验证 § 操作状态要成组试](skills/visual-language/references/scenarios-and-validation.md#操作状态要成组试) | 当前技能（参考） |
 | 禁用时的保留值 | 偏好设置、单选、混合态、原生禁用、父级透明度、键盘焦点、重新启用 | [场景推演与验证 § 禁用时仍能辨认保留的值](skills/visual-language/references/scenarios-and-validation.md#禁用时仍能辨认保留的值) | 当前技能（参考） |
 | 工具栏的焦点与结果 | 方向键、互斥分段、叠加筛选、手动激活、结果核对、focus-visible、细内缘、overflow、防裁切、forced-colors、无阴影 | [方向与控件 § 工具栏](skills/visual-language/references/styles-and-controls.md#3-工具栏toolbar) | 当前技能（参考） |
 | 首页标题字体选择与试排 | 字体角色、真实页面比较、测量与判断及检查范围 | [notes/2026-11-23-235432-hero-type-selection.md § 用真实页面比较](notes/2026-11-23-235432-hero-type-selection.md#用真实页面比较) | 短想法 |
