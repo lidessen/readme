@@ -25,6 +25,7 @@
 - 增量核对：`e8c265e` / 2026-12-26（基线；核对 visual-language 的靠后页筛选、空态语义与恢复验证及对应索引；其他来源未重新核对）
 - 增量核对：`9d246c4` / 2026-12-26（基线；核对 visual-language 的跨页选择与批量作用范围验证及对应索引；其他来源未重新核对）
 - 增量核对：`d8ea306` / 2026-12-26（基线；核对 visual-language 原生小控件与重复语境验证及两份索引；其他来源未重新核对）
+- 增量核对：`fec7dc4` / 2026-12-26（基线；核对 visual-language 单一目标焦点归属验证及两份索引；其他来源未重新核对）
 - 维护：[principles-index](skills/principles-index/SKILL.md)（收录标准、状态口径与刷新流程见该技能）
 
 这是本仓库哲学、方法论与原则的检索工具（finding aid）。每条 = 主题、鉴别性搜索关键词、来源位置
@@ -157,6 +158,7 @@
 | 字段归属与步进状态验证 | 可见边缘、辅助信息、错误提示、有界步进、上下限、草稿态 | [场景推演与验证 § 空间先服务阅读](skills/visual-language/references/scenarios-and-validation.md#空间先服务阅读)、[操作状态要成组试](skills/visual-language/references/scenarios-and-validation.md#操作状态要成组试) | 当前技能（参考） |
 | 原生小控件与重复语境 | 复选框、表格连续多行、整行高亮、实际显示尺寸、累积视觉重量、半选、原生绘制、渲染来源、命中区、forced-colors | [场景推演与验证 § 操作状态要成组试](skills/visual-language/references/scenarios-and-validation.md#操作状态要成组试) | 当前技能（参考） |
 | 禁用时的保留值 | 偏好设置、单选、混合态、原生禁用、父级透明度、键盘焦点、重新启用 | [场景推演与验证 § 禁用时仍能辨认保留的值](skills/visual-language/references/scenarios-and-validation.md#禁用时仍能辨认保留的值) | 当前技能（参考） |
+| 单一目标的焦点归属 | 单选行、圆点、整行说明、重复焦点环、原生输入、整行容器、目标数、选中标记、双线焦点环、嵌套独立控件 | [方向与控件 § 单一目标的焦点归属](skills/visual-language/references/styles-and-controls.md#单一目标的焦点归属)、[场景推演与验证 § 操作状态要成组试](skills/visual-language/references/scenarios-and-validation.md#操作状态要成组试) | 当前技能（参考） |
 | 工具栏的焦点与结果 | 方向键、互斥分段、叠加筛选、手动激活、结果核对、focus-visible、细内缘、overflow、防裁切、forced-colors、无阴影 | [方向与控件 § 工具栏](skills/visual-language/references/styles-and-controls.md#3-工具栏toolbar) | 当前技能（参考） |
 | 首页标题字体选择与试排 | 字体角色、真实页面比较、测量与判断及检查范围 | [notes/2026-11-23-235432-hero-type-selection.md § 用真实页面比较](notes/2026-11-23-235432-hero-type-selection.md#用真实页面比较) | 短想法 |
 | 断点两侧的排印层级 | 响应式断点、排印层级、段间距、宿主组件、扫读顺序、组内与组间 | [场景推演与验证 § 空间先服务阅读](skills/visual-language/references/scenarios-and-validation.md#空间先服务阅读) | 当前技能（参考） |
