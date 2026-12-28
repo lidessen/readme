@@ -94,6 +94,7 @@ bun run check:workers
 | 任务 | 方法入口 |
 | --- | --- |
 | 推进开发任务、带目标工作并从工作基线到验收，兼容与测试投入按当前主导约束适配 | [agile-development](skills/agile-development/SKILL.md) |
+| 通用方案与架构设计总控（1 门槛 + 5 步骤，串联调研、架构、命名、消融、评审与切片交付） | [solution-design](skills/solution-design/SKILL.md) |
 | 组织职责、依赖与整体结构 | [architecture](skills/architecture/SKILL.md) |
 | 设计 Agent 指导、面向 Agent 的视图或发展方法 | [agent-guidance](skills/agent-guidance/SKILL.md)、[skill-incubator](skills/skill-incubator/SKILL.md) |
 | 设计或评估 Agent 工作偏好与差异化视角 | [agent-personality](skills/agent-personality/SKILL.md) |
@@ -122,13 +123,13 @@ Pack 提供分组浏览和安装入口，成员与仓库源码分别维护：
 
 | Pack | 技能数 | 包含的技能 |
 | --- | ---: | --- |
-| [lidessen](https://skills.sh/p/VwNOI0FZ0EAGV7Hy) | 27 | 以下各组去重后的全部技能 |
+| [lidessen](https://skills.sh/p/VwNOI0FZ0EAGV7Hy) | 28 | 以下各组去重后的全部技能 |
 | [agent](https://skills.sh/p/djYQ0UTttmOpfna4) | 4 | [skill-incubator](skills/skill-incubator/SKILL.md)、[agent-guidance](skills/agent-guidance/SKILL.md)、[agent-personality](skills/agent-personality/SKILL.md)、[divide-and-conquer](skills/divide-and-conquer/SKILL.md) |
-| [development](https://skills.sh/p/SazSJU8yDLRSqIF5) | 16 | [architecture](skills/architecture/SKILL.md)、[arch-cleanup](skills/arch-cleanup/SKILL.md)、[assurance-review](skills/assurance-review/SKILL.md)、[concept-naming](skills/concept-naming/SKILL.md)、[defrag](skills/defrag/SKILL.md)、[design-forge](skills/design-forge/SKILL.md)、[design-steward](skills/design-steward/SKILL.md)、[doc-writing](skills/doc-writing/SKILL.md)、[interface-design](skills/interface-design/SKILL.md)、[visual-language](skills/visual-language/SKILL.md)、[agile-development](skills/agile-development/SKILL.md)、[ui-improvement](skills/ui-improvement/SKILL.md)、[ui-walkthrough](skills/ui-walkthrough/SKILL.md)、[risk-driven-testing](skills/risk-driven-testing/SKILL.md)、[docker-bun](skills/docker-bun/SKILL.md)、[dependency-upgrade](skills/dependency-upgrade/SKILL.md) |
+| [development](https://skills.sh/p/SazSJU8yDLRSqIF5) | 17 | [solution-design](skills/solution-design/SKILL.md)、[architecture](skills/architecture/SKILL.md)、[arch-cleanup](skills/arch-cleanup/SKILL.md)、[assurance-review](skills/assurance-review/SKILL.md)、[concept-naming](skills/concept-naming/SKILL.md)、[defrag](skills/defrag/SKILL.md)、[design-forge](skills/design-forge/SKILL.md)、[design-steward](skills/design-steward/SKILL.md)、[doc-writing](skills/doc-writing/SKILL.md)、[interface-design](skills/interface-design/SKILL.md)、[visual-language](skills/visual-language/SKILL.md)、[agile-development](skills/agile-development/SKILL.md)、[ui-improvement](skills/ui-improvement/SKILL.md)、[ui-walkthrough](skills/ui-walkthrough/SKILL.md)、[risk-driven-testing](skills/risk-driven-testing/SKILL.md)、[docker-bun](skills/docker-bun/SKILL.md)、[dependency-upgrade](skills/dependency-upgrade/SKILL.md) |
 | [workflow](https://skills.sh/p/id3m9AGDJSzskEsP) | 3 | [research-synthesis](skills/research-synthesis/SKILL.md)、[plan-value-analysis](skills/plan-value-analysis/SKILL.md)、[draft-video](skills/draft-video/SKILL.md) |
 | writing（本地分组，线上 Pack 待建） | 4 | [capture](skills/capture/SKILL.md)、[draft](skills/draft/SKILL.md)、[post-review](skills/post-review/SKILL.md)、[post-visual](skills/post-visual/SKILL.md) |
 
-Pack 的成员按 [`skills.sh.json`](skills.sh.json) 的分组定义，各组可以交叉包含同一技能，同一份技能源码不因分组重复；GitHub 安装不受分组限制，项目按任务选择所需技能即可。线上 Pack 的成员可能滞后于源码（如缺少后加技能），以上表为准。`writing` 是本地分组，线上 Pack 尚未创建；`lidessen` 的 27 是本地分组去重后的数量，线上可能仍为 19。
+Pack 的成员按 [`skills.sh.json`](skills.sh.json) 的分组定义，各组可以交叉包含同一技能，同一份技能源码不因分组重复；GitHub 安装不受分组限制，项目按任务选择所需技能即可。线上 Pack 的成员可能滞后于源码（如缺少后加技能），以上表为准。`writing` 是本地分组，线上 Pack 尚未创建；`lidessen` 的 28 是本地分组去重后的数量，线上可能仍为 19。
 
 Pack 的完整安装尚未通过验收，已有验证副本未完整取得部分技能的引用文件和脚本。完整验证前，项目安装请继续使用下面的 GitHub 直接安装命令。
 

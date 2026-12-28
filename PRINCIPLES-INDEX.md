@@ -27,6 +27,7 @@
 - 增量核对：`d8ea306` / 2026-12-26（基线；核对 visual-language 原生小控件与重复语境验证及两份索引；其他来源未重新核对）
 - 增量核对：`fec7dc4` / 2026-12-26（基线；核对 visual-language 单一目标焦点归属验证及两份索引；其他来源未重新核对）
 - 增量核对：`57cb397` / 2026-12-26（基线；核对 visual-language 长列表浏览位置验证、参考入口及两份索引；其他来源未重新核对）
+- 增量核对：`3bae526` / 2026-12-28（基线；核对新增 solution-design 技能入口全文及技能入口清单，同步 skills.sh.json、README.md 与本索引；其他来源未重新核对）
 - 维护：[principles-index](skills/principles-index/SKILL.md)（收录标准、状态口径与刷新流程见该技能）
 
 这是本仓库哲学、方法论与原则的检索工具（finding aid）。每条 = 主题、鉴别性搜索关键词、来源位置
@@ -36,7 +37,7 @@
 
 ## 范围
 
-- 技能入口共 29 个：已核对入口清单。语义阅读范围见各次核对记录。`theory/` 一级材料、想法文件和归档说明有全文阅读报告；归档中其余 20 个文件仅采集标题，未逐篇读正文。
+- 技能入口共 30 个：已核对入口清单。语义阅读范围见各次核对记录。`theory/` 一级材料、想法文件和归档说明有全文阅读报告；归档中其余 20 个文件仅采集标题，未逐篇读正文。
 - `notes/` 共 12 篇中文原文：原有 11 篇有全文阅读报告，新增首页标题字体短文已全文核对；`blog/` 4 篇草稿有全文阅读报告。按收录标准选择相关入口。`blog/_02` 仅有标题，无正文。
 - 未逐条收录：各技能 `references/` 的其余文件（需要时打开对应目录）、与原则无关的个人观察类短想法、图片资产、构建与站点配置。
 - 译文 `notes/*.en.md` 是派生副本（frontmatter `translation.source` 记录原文哈希），不作为独立来源。
@@ -99,6 +100,7 @@
 
 | 主题 | 搜索关键词 | 来源 | 状态 |
 | --- | --- | --- | --- |
+| 方案与架构设计总控（1 门槛 + 5 步骤） | solution-design、试错成本、对标、本体、正交、用法推演、消融、防发散把关、一页纸冻结、切片防漂移 | [skills/solution-design/SKILL.md § Step 0 先判试错成本](skills/solution-design/SKILL.md#step-0-先判试错成本)、[Step 4 主动消融与防发散把关](skills/solution-design/SKILL.md#step-4-主动消融与防发散把关)、[Step 5 一页纸冻结与切片防漂移](skills/solution-design/SKILL.md#step-5-一页纸冻结与切片防漂移) | 当前技能 |
 | 从目的与现实矛盾组织整体 | 责任、权力、依赖 | [skills/architecture/SKILL.md § 从整体目的与现实矛盾出发](skills/architecture/SKILL.md#从整体目的与现实矛盾出发) | 当前技能 |
 | 先修路，再装防护栏 | 业务主路径、生命周期、真实风险、边界护栏 | [skills/architecture/SKILL.md § 先修路，再装防护栏](skills/architecture/SKILL.md#先修路再装防护栏) | 当前技能 |
 | 结构决策模型 | 六关系、boundary ladder、命名 | [architecture decision-model.md § Boundary ladder](skills/architecture/references/decision-model.md#boundary-ladder) | 当前技能（参考） |
