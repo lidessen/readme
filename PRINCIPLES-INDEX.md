@@ -28,6 +28,7 @@
 - 增量核对：`fec7dc4` / 2026-12-26（基线；核对 visual-language 单一目标焦点归属验证及两份索引；其他来源未重新核对）
 - 增量核对：`57cb397` / 2026-12-26（基线；核对 visual-language 长列表浏览位置验证、参考入口及两份索引；其他来源未重新核对）
 - 增量核对：`3bae526` / 2026-12-28（基线；核对新增 solution-design 技能入口全文及技能入口清单，同步 skills.sh.json、README.md 与本索引；其他来源未重新核对）
+- 增量核对：`4ffafb2` / 2026-12-29（基线；核对新增“刚柔并济、疏堵结合”软硬限制划界正文，同步 assurance-review、solution-design、theory/harness-control-theory.md 与本索引；其他来源未重新核对）
 - 维护：[principles-index](skills/principles-index/SKILL.md)（收录标准、状态口径与刷新流程见该技能）
 
 这是本仓库哲学、方法论与原则的检索工具（finding aid）。每条 = 主题、鉴别性搜索关键词、来源位置
@@ -92,7 +93,7 @@
 | 方法发展、八维评估与遗传演进 | development / quality-assessment / evolution | [skill-incubator development.md § 把核心选择发展为工作关系](skills/skill-incubator/references/development.md#把核心选择发展为工作关系)、[quality-assessment.md § 八维设计量表](skills/skill-incubator/references/quality-assessment.md#八维设计量表)、[evolution.md § 遗传什么](skills/skill-incubator/references/evolution.md#遗传什么表达什么) | 当前技能（参考） |
 | 技能怎样发展、效果怎样判断 | 验证分层、比较、结论强度 | [theory/skill-development.md § 写清当前能支持的结论](theory/skill-development.md#写清当前能支持的结论) | 方法摘编 |
 | 技能形成记录（doc-writing、质量评估、architecture、divide、defrag、steward、孵化实验） | Rossovia 形成记录 | [theory/archive/README.md § 技能形成记录](theory/archive/README.md#技能形成记录) | 项目材料归档 |
-| Harness 控制理论：闭环、分层与门禁 | Agent、Harness、terminal tool、软门禁、多出口 | [theory/harness-control-theory.md](theory/harness-control-theory.md) | 方法摘编 |
+| Harness 控制理论：闭环、分层、刚柔并济与门禁 | Agent、Harness、terminal tool、软门禁、多出口、刚柔并济、疏堵结合、上善若水、因势利导、硬限制、软限制 | [theory/harness-control-theory.md](theory/harness-control-theory.md)、[§ 刚柔并济：硬限制守底线，软限制因势利导](theory/harness-control-theory.md#刚柔并济硬限制守底线软限制因势利导) | 方法摘编 |
 | Agent 人格与差异化视角设计 | MBTI 维度、委派人格 | [skills/agent-personality/SKILL.md § 主流程](skills/agent-personality/SKILL.md#主流程) | 当前技能 |
 | AI 性格与 Agent 心理学的探索 | 矛盾人格、统一自我、输入形式、harness | [notes/2026-08-24-conflicting-thoughts-and-self.md](notes/2026-08-24-conflicting-thoughts-and-self.md)、[notes/2026-08-27-agent-psychology.md](notes/2026-08-27-agent-psychology.md)、[blog/_01-ai-personality.md](blog/_01-ai-personality.md) | 短想法、草稿 |
 
@@ -111,7 +112,7 @@
 | 整理归位与语义保留 | 反事实检查、四类判断 | [skills/defrag/SKILL.md § 不变量](skills/defrag/SKILL.md#不变量)、[defrag evidence.md § 四类判断](skills/defrag/references/evidence.md#四类判断) | 当前技能 |
 | 机制必要性锻打 | 反例、消融、重写而非追加 | [skills/design-forge/SKILL.md § 用减法辨明必要性](skills/design-forge/SKILL.md#用减法辨明必要性) | 当前技能 |
 | 长期维护者的设计取舍 | design-steward 角色 | [skills/design-steward/SKILL.md § 角色正文](skills/design-steward/SKILL.md#角色正文) | 当前技能 |
-| 保障性过度工程审查 | 门禁、误阻断、归位 | [skills/assurance-review/SKILL.md § 用最小证据区分必要与多余](skills/assurance-review/SKILL.md#用最小证据区分必要与多余) | 当前技能 |
+| 保障性过度工程与软硬限制划界审查 | 门禁、误阻断、归位、刚柔并济、疏堵结合、底线从严、控面如水、上善若水、因势利导、叠床架屋、严小漏大、硬限制、软限制 | [skills/assurance-review/SKILL.md § 刚柔并济：底线从严，控面如水](skills/assurance-review/SKILL.md#刚柔并济底线从严控面如水)、[§ 用最小证据区分必要与多余](skills/assurance-review/SKILL.md#用最小证据区分必要与多余) | 当前技能 |
 | 历史方法：委派、工作量与实践回返 | agent-delegation、work-estimation、practice-cycle | [theory/skills.md](theory/skills.md) | 历史原文 |
 | 边界、接回与归位 | 分工、语义保留、结果检查 | [theory/architecture-and-defrag.md § 归位时保留有效的使用关系](theory/architecture-and-defrag.md#归位时保留有效的使用关系) | 方法摘编 |
 | 归档的协作、变更与测试约定 | team-learning、change-review、testing | [theory/archive/README.md § 方法与协作](theory/archive/README.md#方法与协作) | 项目材料归档 |
